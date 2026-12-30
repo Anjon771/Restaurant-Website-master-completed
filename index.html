@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Lunch | Sit down, there is more</title>
+<meta name="description" content="An Indian restaurant page where the table fills with plates as you scroll, with a menu to order from.">
+<link rel="icon" href="img/noodle.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Long Lunch</a>
+  <nav aria-label="Main"><a href="#make">The table</a><a href="#menu">Menu</a><a href="#about">The rules</a><a href="#find">Come by</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Sit down,</i></span> <span><i>there is more</i></span></h1>
+  <div class="prod"><img src="img/noodle.webp" alt="A white plate of noodles with prawns, lime and spring onion" width="592" height="565"></div>
+  <div class="bit" style="left:87%;top:12%;width:13vw;--d:34px;--f:40vh"><img src="img/leaf.webp" alt="" width="488" height="806"></div><div class="bit" style="left:47%;top:74%;width:9vw;--d:-28px;--f:60vh"><img src="img/onion.webp" alt="" width="296" height="288"></div>
+  <div class="say"><p>Indian food for people with no plans this afternoon.</p><a class="btn" href="#menu">See the menu</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="cloth"><img class="a0" src="img/fork.webp" alt="" width="717" height="900"><img class="a1" src="img/noodle.webp" alt="" width="592" height="565"><img class="a2" src="img/bowl.webp" alt="" width="394" height="392"><img class="a3" src="img/pot.webp" alt="" width="481" height="567"><img class="a4" src="img/red.webp" alt="" width="694" height="692"><img class="a5" src="img/onion.webp" alt="" width="296" height="288"><img class="a6" src="img/pasta.webp" alt="" width="564" height="560"><img class="a7" src="img/leaf.webp" alt="" width="488" height="806"></div></div>
+  <div><h2>The table fills</h2><ol id="steps">
+    <li><h3>A fork and a bowl</h3><p>You say you are not that hungry.</p></li>
+    <li><h3>The first plate</h3><p>It is for sharing. It is not enough for sharing.</p></li>
+    <li><h3>Two more</h3><p>Nobody ordered these. Somebody smiled at the cook.</p></li>
+    <li><h3>And one for luck</h3><p>Undo a button. This is a safe place.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Menu</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">There are three rules</h2><p class="rise">Eat with your hand if you like. Take the last piece only if you ask. Never say you are full before the sweets.</p><p class="rise">Tell us what you cannot eat, and we cook around it.</p></div>
+  <div class="pic2 rise"><img src="img/paratha.webp" alt="Folded flat bread with pickle and yoghurt" width="1200" height="845" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/room.webp" alt="Wine glasses and flowers on a table" width="361" height="539" loading="lazy"></div>
+  <div><h2 class="rise">Any time after one</h2><p class="rise">We open at one and nobody checks the clock. Big families, please send us your order first.</p><p class="rise"><a class="btn" href="#menu">Order lunch</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(28vw,448px)"><span style="--i:0">L</span><span style="--i:1">u</span><span style="--i:2">n</span><span style="--i:3">c</span><span style="--i:4">h</span></p><div class="wrap foot"><p>You can take the rest home.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your table</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Send to the kitchen</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
